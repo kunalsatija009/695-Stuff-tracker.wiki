@@ -1,5 +1,3 @@
 ## Overview
-***
 ## Features
-***
 ## User Stories 
