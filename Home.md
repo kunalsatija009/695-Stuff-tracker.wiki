@@ -34,14 +34,16 @@ If a problem arises during a working team meeting that warrants alerting our man
 ### Status meetings
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
 
-## Timeline and Milestones
+## Timeline and Milestones 
+Working timeline and milestones:
 * Design/Architecture developed and documented: TDB
 * Frame work developed: TBD
-* Application Demonstrated and Completed: Week 13
+* Application Completed: Week 12
+* Application Demonstration: Week 13
 
 ## Risks
 * Currently our team has little experience with full stack development so learning how to tie together the front and back ends could become a challenge to completing the application within our scheduled time frame. The manage this risk we will ensure we scope our project accordingly to allow for time to learn as well as develop the application.
 
 ## Assumptions 
-* None currently
+* TBD
 
