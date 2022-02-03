@@ -36,9 +36,12 @@ Status meetings are meetings where the project manager and/or project leader rep
 
 ## Timeline and Milestones 
 Working timeline and milestones:
-* Design/Architecture developed and documented: TDB
-* Frame work developed: TBD
-* Application Completed: Week 12
+* Design/Architecture Developed and Documented: TDB
+* Sprint 1 Complete: TBD
+* Sprint 2 Complete: TBD
+* Sprint 3 Complete: TBD
+* Sprint 4 Complete: TBD
+* Application Development Completed: Week 12
 * Application Demonstration: Week 13
 
 ## Risks
