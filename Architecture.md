@@ -6,3 +6,5 @@
 # Solution Design
 ## High-Level Context View
 ## Container View
+# Non-functional Requirements
+# Assumptions
