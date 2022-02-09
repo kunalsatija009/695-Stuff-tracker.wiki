@@ -14,10 +14,9 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
    * Lambda: Host the code
 # Solution Design
 ## High-Level Context View
-
+![Context Diagram](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/Context%20Diagram.png)
 ## Container View
 ![Container Diagram](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/Container%20Diagram-1.png)
-
 # Non-functional Requirements
 * Performance:
  *   The system shall respond to each user search inquiry within 5 seconds of sending the search.
