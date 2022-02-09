@@ -12,11 +12,14 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
 * Hosting Platform: Free Tier AWS (S3, Lambda)
    * S3: Store files (pictures), Website hosting
    * Lambda: Host the code
+
 # Solution Design
+The Fixer software will communicate with the user who will input and search for their items, the Facebook Market place to link any items for sale to their respective entry in Fixer, and TinSearch which will be used to search photos via photo recognition. Within fixer we will have our front end web page that allows the use to make requests and provide input to Fixer, the backend python application which will be in charge of performing all the functionality and capabilities of the application, and our database which will be queried by the python application and hold the users account information, item inventory, and photos.
 ## High-Level Context View
 ![Context Diagram](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/Context%20Diagram.png)
 ## Container View
 ![Container Diagram](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/Container%20Diagram-1.png)
+
 # Non-functional Requirements
 * Performance:
  *   The system shall respond to each user search inquiry within 5 seconds of sending the search.
