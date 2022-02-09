@@ -1,10 +1,33 @@
 # Overview
+The Fixer application is aimed at any person who has items in their lives they want to have an easy way to manage and track. A user will be able to create a profile and add items to their inventory. For each item a user will be able to add tags to quicker search capability as well a photo of the item. Users will then categorize their items in a way that is easy for them to track. In addition we plan to add capabilities to search for an item in your database via photo recognition, share items with friends, and create links to Facebook Marketplace where they can sell items.
+
+Fixer will be a web application hosted on AWS S3 with the python backend application being hosted in Lambda. The backend application will be responsible for querying the database of user items and inventory to add, remove, and search for items. The backend will also be responsible for communicating with the photo recognition software and Facebook Marketplace.
+
 # Technology Stack
 ## Languages
+* Python for backend development
 ## Tools
+* DynamoDB: Database
 ## Infrastructure
+* Hosting Platform: Free Tier AWS (S3, Lambda)
+   * S3: Store files (pictures), Website hosting
+   * Lambda: Host the code
 # Solution Design
 ## High-Level Context View
+
 ## Container View
+
 # Non-functional Requirements
+* Performance:
+ *   The system shall respond to each user search inquiry within 5 seconds of sending the search.
+* Security:
+ *   The system shall not allow users to access another users database information that they do tag as public.
+* Scalability:
+ *   The system shall allow for up to X number of users.
+* Reliability:
+ *   The system shall experience less than 1 critical failure per one month time frame.
+* Testability:
+ *   The system shall pass all unit tests.
+ *   If a unit test fails the failure shall be resolved within 1 business day.
+
 # Assumptions
