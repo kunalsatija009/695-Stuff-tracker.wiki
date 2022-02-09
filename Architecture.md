@@ -24,17 +24,17 @@ The Fixer software will communicate with the user who will input and search for 
 ![Container Diagram](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/Container%20Diagram-1.png)
 
 # Non-functional Requirements
-* Performance:
- *   The system shall respond to each user search inquiry within 5 seconds of sending the search.
-* Security:
- *   The system shall only allow users to access another user’s database information that they tag as public.
-* Scalability:
- *   The system shall allow for up to 10,000 active users at a time.
-* Reliability:
- *   The system shall experience less than 1 critical failure per one month time frame.
-* Testability:
- *   The system shall pass all unit tests.
- *   If a unit test fails the failure shall be resolved within 1 business day.
+Performance:
+  *   The system shall respond to each user search inquiry within 5 seconds of sending the search.
+Security:
+  *   The system shall only allow users to access another user’s database information that they tag as public.
+Scalability:
+  *   The system shall allow for up to 10,000 active users at a time.
+Reliability:
+  *   The system shall experience less than 1 critical failure per one month time frame.
+Testability:
+  *   The system shall pass all unit tests.
+  *   If a unit test fails the failure shall be resolved within 1 business day.
 
 # Assumptions
 * Using all the AWS services  previously mentioned will be in the free tier.
