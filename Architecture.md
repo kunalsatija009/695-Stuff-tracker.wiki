@@ -16,6 +16,7 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
 ## High-Level Context View
 
 ## Container View
+![Container Diagram](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/Container%20Diagram-1.png)
 
 # Non-functional Requirements
 * Performance:
