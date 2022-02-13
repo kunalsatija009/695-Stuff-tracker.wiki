@@ -1,5 +1,7 @@
 # Overview
 
+Whether you live in a large house or a cozy apartment, keeping track of the items in your home can be a tedious process. While it may seem like a chore, taking the time to assess and organize your home inventory is a great way to keep track of what you have.
+
 # Features
 
 * Sign-Up Page
