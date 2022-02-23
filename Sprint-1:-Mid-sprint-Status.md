@@ -3,50 +3,47 @@
 ## Date:  2/23/2022
 ## Major Project Feature Summary:
 
-**Major Project Feature % completed to date**
-- Getting the time module 50%
-- Time reporting dashboard 40%
-- Prediction Module 15%
-- Performance testing 0%
-- Integration of authentication with platform 10%
-- Full CI/CD implementation to AWS 60%
-- Usability testing 0%
+**Major Project Feature**
+Sprint 1 includes the following features:
+* US00: Hosting Environment Setup
+* US01: Sign-Up Page
+* US02: Sign-In Page
+* US03: Categorial Capabilities
+
+See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/projects/1) for story/task progress.
 
 ## Current Project Status:   _GREEN_
 
 We did not anticipate the dependency most of our tasks would have on the setup of our AWS environment so we were able to start creating outlines for our Python application but now that we have our AWS account setup we can begin to communicate with AWS via our application backend.
 
-
 ## Team Status Summary:
-We are making good progress figuring out how to utilize the 
+We are making good progress figuring out how to utilize the different services AWS has to offer. We are finding the research aspect takes more time than anticipated. We set up our GitHub code storage setup and started implementing our user stories in branches.
 
 ## Team Goals for the upcoming week: 
 
 This upcoming week, now that we have our AWS account set up, we want to finish setup of the rest of our environment within AWS and begin communicating with it through our Python application. Mainly focused on finish up the log in capability and database communication.
 
-
- 
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **Next week:** compete the testing pipeline 
-
-
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
-
-
+* **Kunal**: Worked on becoming more familiar with AWS Cognito and researching how we can use it to integrate with our application for simple and effective user log in.
+     **Next week:** Complete integration with AWS Cognito with our backend application. 
+* **Margie**: Worked on setting up the GitHub repo for code commits and started US03.03 which entailed setting up the outline for the code that would access our DynamoDB. Additionally began setting up classes to be used for Unit Testing.
+     **Next week:** Complete the connection code to our DynamoDB and hooking our unit tests up to Travis CI.
+* **Tyler**:  Created and set up our AWS account and set up access for the rest of the team members. As well as researched and help plan the use AWS Cognito.
+     **Next week:** Complete setup of our AWS environment including the DynamoDB and the AWS Server.
+* **Vandan**: Developed our test plan for this weeks stories and designed, created mock-ups, and began implementation of our user interfaces to support each user story.
+     **Next week:** Complete UI's for each user story.
 
 ## Past week team activities:
 
-Description of activities in past week and who was involved
-
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Sprint kick-off meeting 2/17/2022, Kunal, Margie, Tyler, Vandan
+* Working group meeting 2/20/2022 Kunal, Margie, Tyler
+* Working group meeting 2/20/2022 Kunal, Tyler, Vandan
 
 ## Team Project Decisions:
 We will be using AWS's Amazon Cognito which service that provides user authorization, authentication, and management of users for a web application. We can utilize the boto3 which is AWS's SDK for Python to interface with Cognito through our application. 
+
+Additionally, for continuous integration we will be linking our unit tests up with Travis CI so that they run and status each time we commit new source code.
 
 ## Other Comments:
 No other comments
