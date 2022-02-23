@@ -26,13 +26,13 @@ This upcoming week, now that we have our AWS account set up, we want to finish s
 ## Individual Team Member Status:
 
 * **Kunal**: Worked on becoming more familiar with AWS Cognito and researching how we can use it to integrate with our application for simple and effective user log in.
-     **Next week:** Complete integration with AWS Cognito with our backend application. 
+    * **Next week:** Complete integration with AWS Cognito with our backend application. 
 * **Margie**: Worked on setting up the GitHub repo for code commits and started US03.03 which entailed setting up the outline for the code that would access our DynamoDB. Additionally began setting up classes to be used for Unit Testing.
-     **Next week:** Complete the connection code to our DynamoDB and hooking our unit tests up to Travis CI.
+    * **Next week:** Complete the connection code to our DynamoDB and hooking our unit tests up to Travis CI.
 * **Tyler**:  Created and set up our AWS account and set up access for the rest of the team members. As well as researched and help plan the use AWS Cognito.
-     **Next week:** Complete setup of our AWS environment including the DynamoDB and the AWS Server.
+    * **Next week:** Complete setup of our AWS environment including the DynamoDB and the AWS Server.
 * **Vandan**: Developed our test plan for this weeks stories and designed, created mock-ups, and began implementation of our user interfaces to support each user story.
-     **Next week:** Complete UI's for each user story.
+    * **Next week:** Complete UI's for each user story.
 
 ## Past week team activities:
 
