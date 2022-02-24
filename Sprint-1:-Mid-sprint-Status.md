@@ -38,7 +38,7 @@ This upcoming week, now that we have our AWS account set up, we want to finish s
 
 * Sprint kick-off meeting 2/17/2022, Kunal, Margie, Tyler, Vandan
 * Working group meeting 2/20/2022 Kunal, Margie, Tyler
-* Working group meeting 2/20/2022 Kunal, Tyler, Vandan
+* Working group meeting 2/22/2022 Kunal, Tyler, Vandan
 
 ## Team Project Decisions:
 We will be using AWS's Amazon Cognito which service that provides user authorization, authentication, and management of users for a web application. We can utilize the boto3 which is AWS's SDK for Python to interface with Cognito through our application. 
