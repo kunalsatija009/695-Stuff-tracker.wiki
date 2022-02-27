@@ -1,4 +1,5 @@
 # Overview
+This page will include our manual test cases to be performed as completion criteria for each of the user stories we will complete during this project. Each user story will have a set of test steps and we will record the current status against each of these test cases here.
 # Testing
 ### Test Cases Of Sprint1
 **Sign-Up Page**
