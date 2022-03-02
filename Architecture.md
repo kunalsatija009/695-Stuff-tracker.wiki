@@ -5,11 +5,13 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
 
 # Technology Stack
 ## Languages
-* Back End: Python
+* Back End: Python with Flask
 * Front End: HTML/CSS, Bootstrap
 
 ## Tools
 * DynamoDB: Database
+* Sign-up management: Cognito
+* AWS SDK library for Python: Boto3
 ## Infrastructure
 * Hosting Platform: Free Tier AWS (S3, Lambda)
    * AWS Services that we plan to use
