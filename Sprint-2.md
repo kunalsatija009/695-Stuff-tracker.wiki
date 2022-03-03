@@ -4,6 +4,7 @@ Finish Previous User Stories:
 > * US01: Sign-Up Page
 > * US02: Sign-In Page
 > * US03: Categorial Capabilities 
+
 New User Stories:
 > * US04: Hosting Environment Setup
 > * US05: Sign-Up Page
