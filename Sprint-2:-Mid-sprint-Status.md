@@ -5,7 +5,7 @@ NOT UPDATED - 3/10/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature**
-Sprint 1 includes the following features:
+See feature progress percentages:
 * US00: Hosting Environment Setup - 60%
 * US01: Sign-Up Page - 40%
 * US02: Sign-In Page - 40%
