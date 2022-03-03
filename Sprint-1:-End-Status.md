@@ -38,22 +38,23 @@ The goal for this upcoming week is to complete our Sprint stories, finishing set
 
 ## Individual Team Member Status:
 
-* **Kunal**: Worked on becoming more familiar with AWS Cognito and researching how we can use it to integrate with our application for simple and effective user log in.
-    * **Next week:** Complete integration with AWS Cognito with our backend application. _
-* **Margie**: Worked on setting up the GitHub repo for code commits and started US03.03 which entailed setting up the outline for the code that would access our DynamoDB. Additionally began setting up classes to be used for Unit Testing.
-    * **Next week:** Complete the connection code to our DynamoDB and hooking our unit tests up to Travis CI.
-* **Tyler**:  Created and set up our AWS account and set up access for the rest of the team members. As well as researched and help plan the use AWS Cognito.
-    * **Next week:** Complete setup of our AWS environment including the DynamoDB and the AWS Server._
-* **Vandan**: Developed our test plan for this weeks stories and designed, created mock-ups, and began implementation of our user interfaces to support each user story.
-    * **Next week:** Complete UI's for each user story.
+* **Kunal**: Worked on backend python script to take the data from the Cognito log in and lead into the rest of our application.
+    * **Next week:** Complete integration and testing of his script and working on implementing back end application for Sprint 2 user stories.
+* **Margie**: Worked on backend python code to access and modify both our Category and Item databases. Working on setting up UTs. Having difficulty getting necessary environment setup for mocking the database in these tests.
+    * **Next week:** Test the database classes and continue working on getting UTs set up. Additionally working on implementing back end application for Sprint 2 user stories.
+* **Tyler**:  Created and set up our AWS account and set up access for the rest of the team members. Set up both our Cognito user pools and DynamoDB tables for Categories and Items.
+    * **Next week:** Complete set up of our EC2 server for team testing to begin.
+* **Vandan**: Worked on UI designs and customizing the user Log-in/Sign-up page for our application.
+    * **Next week:** Design and implement the UIs for the Category and Item database methods.
 
 ## Past week team activities:
 
 * Sprint midpoint meeting 2/24/2022, Kunal, Margie, Tyler, Vandan
-* Weekly sprint meeting 2/24/2022, Kunal, Margie, Tyler, Vandan
+* Working group meeting 2/24/2022, Margie, Tyler, Vandan
+* WhatsApp daily communication, Kunal, Margie, Tyler, Vandan
 
 ## Team Project Decisions:
-_TBD_
+We are going to try using Flask to connect our FrontEnd with our BackEnd. A risk here is that our group has little experience with development that involves connecting a front end with a back end so this will be something that needs to be researched and learned by each team member. 
 
 ## Other Comments:
 No other comments
