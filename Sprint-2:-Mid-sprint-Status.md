@@ -6,11 +6,22 @@ NOT UPDATED - 3/10/2022
 
 **Major Project Feature**
 Sprint 1 includes the following features:
-* US00: Hosting Environment Setup
-* US01: Sign-Up Page
-* US02: Sign-In Page
-* US03: Categorial Capabilities
-
+* US00: Hosting Environment Setup - 60%
+* US01: Sign-Up Page - 40%
+* US02: Sign-In Page - 40%
+* US03: Categorial Capabilities - 25%
+* US04: Adding items - 0%
+* US05: Update Items - 0%
+* US06: Remove Items - 0%
+* US07: Search Items - 0%
+* US08: Sell Items - 0%
+* US09: Donate Items - 0%
+* US10: Suggestions - 0%
+* US11: Sorting Items - 0%
+* US12: Share Option - 0%
+* US13: warranty / guaranty / Expiration - 0%
+* US14: Curency conversion - 0%
+* US15: User-Guide - 0%
 See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/projects/1) for story/task progress.
 
 ## Current Project Status:   _GREEN_
