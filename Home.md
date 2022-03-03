@@ -26,7 +26,7 @@ For this project our team will create a product that allows users to easily mana
 ## Communications Plan
 
 ### Working team meetings
-Our team will be meeting weekly during our scheduled class time and then will additionally meet via Zoom outside of class. Currently we are working on determining set meeting times but some of our potential times to meet would include a weekend meeting or week night meeting. We are utilizing the application WhatsApp to stay in touch throughout the week and coordinate our schedules for times to meet.
+Our team will be meeting weekly during our scheduled class time and then will additionally meet via Zoom outside of class. Currently our working meeting is scheduled for Sunday evenings. We add in additional meetings ad-hoc. We are utilizing the application WhatsApp to stay in touch throughout the week and coordinate our schedules for times to meet.
 
 ### Issues meetings
 If a problem arises during a working team meeting that warrants alerting our manager, we will have our team lead reach out via email to the manager to find an available time (CCing the rest of the team), while coordinating with the rest of the team members via the WhatsApp to ensure all necessary parties are available for the issues meeting.
@@ -36,17 +36,17 @@ Status meetings are meetings where the project manager and/or project leader rep
 
 ## Timeline and Milestones 
 Working timeline and milestones:
-* Design/Architecture Developed and Documented: TDB
-* Sprint 1 Complete: TBD
-* Sprint 2 Complete: TBD
-* Sprint 3 Complete: TBD
-* Sprint 4 Complete: TBD
-* Application Development Completed: Week 12
-* Application Demonstration: Week 13
+* Design/Architecture Developed and Documented: 2/17/22
+* Sprint 1 Complete: 3/3/22
+* Sprint 2 Complete: 3/24/22
+* Sprint 3 Complete: 4/7/22
+* Sprint 4 Complete: 4/21/22
+* Sprint 5 Complete: 5/5/22
+* Application Demonstration: 5/5/22
 
 ## Risks
 * Currently our team has little experience with full stack development so learning how to tie together the front and back ends could become a challenge to completing the application within our scheduled time frame. The manage this risk we will ensure we scope our project accordingly to allow for time to learn as well as develop the application.
 
 ## Assumptions 
-* TBD
+* We are assuming we will be able to keep all of the AWS services we need are available within the free tier.
 
