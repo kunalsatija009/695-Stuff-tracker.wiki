@@ -10,6 +10,6 @@ New User Stories:
 > * US05: Sign-Up Page
 > * US06: Sign-In Page
 # Mid-Sprint Status
-* [Sprint 2: Mid-sprint Status](https://github.com/kunalsatija009/695-Stuff-tracker/wiki/Sprint-1:-Mid-sprint-Status)
+* [Sprint 2: Mid-sprint Status](https://github.com/kunalsatija009/695-Stuff-tracker/wiki/Sprint-2:-Mid-sprint-Status)
 # Sprint Status
-* [Sprint 2: End Status](https://github.com/kunalsatija009/695-Stuff-tracker/wiki/Sprint-Status-Date:)
+* [Sprint 2: End Status](https://github.com/kunalsatija009/695-Stuff-tracker/wiki/Sprint-2:-End-Status)
