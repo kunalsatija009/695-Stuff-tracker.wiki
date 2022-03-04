@@ -18,7 +18,7 @@ This page will include our manual test cases to be performed as completion crite
 > 1. User enter the web application URL in the application.
 > 2. User navigates to the web application homepage.
 > 3. User enter the username and password in the sign-In form.
-> 4. Verify that after successfully signing into the application user can view his/her health data.
+> 4. Verify that after successfully signing into the application user can view his/her items.
 
 **US03: Categorial capability** 
 > Verify that the application allows its user to add a category:
