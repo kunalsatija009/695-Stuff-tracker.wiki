@@ -1,4 +1,3 @@
-NOT UPDATED - 3/10/2022
 # Project Status Update:   Fixer
 ## Middle of Sprint 2
 ## Date:  3/10/2022
@@ -6,13 +5,14 @@ NOT UPDATED - 3/10/2022
 
 **Major Project Feature**
 See feature progress percentages:
-* US00: Hosting Environment Setup - 60%
-* US01: Sign-Up Page - 40%
-* US02: Sign-In Page - 40%
-* US03: Categorial Capabilities - 25%
-* US04: Adding items - 0%
-* US05: Update Items - 0%
-* US06: Remove Items - 0%
+* US00: Hosting Environment Setup - 100%
+* US01: Sign-Up Page - 25%
+* US02: Sign-In Page - 25%
+* US03: Categorial Capabilities - 50%
+* US04: Adding items - 50%
+* US05: Update Items - 50%
+* US06: Remove Items - 50%
+* US16: AWS Infrastructure Connectivity - 50%
 * US07: Search Items - 0%
 * US08: Sell Items - 0%
 * US09: Donate Items - 0%
@@ -24,38 +24,39 @@ See feature progress percentages:
 * US15: User-Guide - 0%
 See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/projects/1) for story/task progress.
 
-## Current Project Status:   _GREEN_
+## Current Project Status:   _YELLOW_
 
-We did not anticipate the dependency most of our tasks would have on the setup of our AWS environment so we were able to start creating outlines for our Python application but now that we have our AWS account setup we can begin to communicate with AWS via our application backend.
+So far this sprint we are still unable to close any of our implementation stories. We spent a large amount of time looking into integrating AWS Cognito with our user application and have decided that the learning curve for this integration is more than we have time for. We have pivoted to decide to create our own sign-in/up system using dynamoDB for storage. For this reason we are statusing yellow as we had to restart the sing-in/up stories. 
 
 ## Team Status Summary:
-We are making good progress figuring out how to utilize the different services AWS has to offer. We are finding the research aspect takes more time than anticipated. We set up our GitHub code storage setup and started implementing our user stories in branches.
+
+As stated in the previous section we need to redo our sign-in/up stories as we had to pivot away from using AWS's Cognito management service. Aside from these stories we were able to get our EC2 server running with scripts to test out our backend connections to the AWS DynamoDB tables we have for items and categories. We were successfully able to write and read from the DynamoDB and now to close these stories out will need to connect these backend functions with our FrontEnd.
 
 ## Team Goals for the upcoming week: 
 
-This upcoming week, now that we have our AWS account set up, we want to finish setup of the rest of our environment within AWS and begin communicating with it through our Python application. Mainly focused on finish up the log in capability and database communication.
+The goal for this upcoming week is to implement our sign-in/up portion of the application from both a front end and a back end perspective. Additionally, if time permits, we plan to implement as many of our front end portions of the category and item table actions and connect our backend to those.
 
 ## Individual Team Member Status:
 
-* **Kunal**: Worked on becoming more familiar with AWS Cognito and researching how we can use it to integrate with our application for simple and effective user log in.
-    * **Next week:** Complete integration with AWS Cognito with our backend application. 
-* **Margie**: Worked on setting up the GitHub repo for code commits and started US03.03 which entailed setting up the outline for the code that would access our DynamoDB. Additionally began setting up classes to be used for Unit Testing.
-    * **Next week:** Complete the connection code to our DynamoDB and hooking our unit tests up to Travis CI.
-* **Tyler**:  Created and set up our AWS account and set up access for the rest of the team members. As well as researched and help plan the use AWS Cognito.
-    * **Next week:** Complete setup of our AWS environment including the DynamoDB and the AWS Server.
-* **Vandan**: Developed our test plan for this weeks stories and designed, created mock-ups, and began implementation of our user interfaces to support each user story.
-    * **Next week:** Complete UI's for each user story.
+* **Kunal**: This week Kunal continued trying to integrate a backend script with the AWS Cognito service, he helped identify that the effort required to continue down this path was going to be more than anticipated or that we have time for.
+    * **Next week:** This coming week Kunal will be working on implementing the python back end for our own sign-in/up methods storing user information in DynamoDB.
+* **Margie**: This week Margie worked on trying out the backend python connection with the Category and Item tables in the DynamoDB on our EC2 server and using a test script was successfully able to test and see our database reacting to each of the items.
+    * **Next week:** As front end UIs become available she will work on connecting the front end to our backend flask/python application. 
+* **Tyler**:  This week Tyler was able to complete the set up of our EC2 server and verify that we were able to connect to our AWS database through the EC2 server.
+    * **Next week:** Coming up he will focus on looking at our EC2 server environment and how we can properly capture it in GitHub.
+* **Vandan**: This week Vandan worked on additional UI designs for our database. She also worked with Kunal to identify the need to switch our sign-in/up approach.
+    * **Next week:** Previously Vandan had designed sign-in/up UIs and began implementation prior to us deciding to try Cognito. She will now work on using these designs and beginning implementation to create the custom sign-in/up UIs. Additionally, she will be working on implementation of our category and item accessors.
 
 ## Past week team activities:
 
-* Sprint kick-off meeting 2/17/2022, Kunal, Margie, Tyler, Vandan
-* Working group meeting 2/20/2022 Kunal, Margie, Tyler
-* Working group meeting 2/22/2022 Kunal, Tyler, Vandan
+* Sprint kickoff meeting 3/3/2022, Kunal, Margie, Tyler, Vandan
+* Working group meeting 3/6/2022, Kunal, Margie, Tyler, Vandan
+* WhatsApp daily communication, Kunal, Margie, Tyler, Vandan
 
 ## Team Project Decisions:
-We will be using AWS's Amazon Cognito which service that provides user authorization, authentication, and management of users for a web application. We can utilize the boto3 which is AWS's SDK for Python to interface with Cognito through our application. 
 
-Additionally, for continuous integration we will be linking our unit tests up with Travis CI so that they run and status each time we commit new source code.
+While we have spent a lot of time researching and trying to incorporate AWS's Cognito service for sign-up and sign-in management we have made the decision as a team to move away from using Cognito. As we are still towards the front end of our project we decided we needed to mke this decision now so we can move forward with a different solution. Our new plan will be to develop our own sign-in and sign-up system within our application using DyanmoDB to store our user log-in information.
 
 ## Other Comments:
+
 No other comments
