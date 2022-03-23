@@ -33,13 +33,19 @@ This page will include our manual test cases to be performed as completion crite
 > N/A
 
 **US01: Sign-Up Page**
-> TBD
+* Steps Pass: 1 - 3
+* Steps Fail: 4 
+  * Path to pass: Complete implementation of authentication via Flask built in auth
 
 **US02: Sign-In Page**
-> TBD
+* Steps Pass: 1 - 3
+* Steps Fail: 4
+  * Path to pass: Complete implementation of authentication via Flask built in auth
 
 **US03: Categorial capability** 
-> TBD
+* Steps Pass: 1, 2, 4, 5
+* Steps Fail: 3
+  * Path to pass: Complete implementation of authentication via Flask built in auth
 
 ## Test Cases Sprint 2
 
@@ -71,10 +77,16 @@ This page will include our manual test cases to be performed as completion crite
 
 ### Test Results Sprint 2
 **US04: Add Item**
-> TBD
+* Steps Pass: 1, 2, 4, 5
+* Steps Fail: 3
+  * Path to pass: Complete implementation of authentication via Flask built in auth
 
 **US05: Update Item**
-> TBD
+* Steps Pass: 1, 2
+* Steps Fail: 3 - 6
+  * Path to pass: Implementation of the UI to control updating item
 
 **US06: Remove Item** 
-> TBD
+* Steps Pass: 1, 2
+* Steps Fail: 3 - 6
+  * Path to pass: Implementation of the UI to control deleting item
