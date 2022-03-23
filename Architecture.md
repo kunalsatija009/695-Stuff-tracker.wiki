@@ -10,13 +10,13 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
 
 ## Tools
 * DynamoDB: Database
-* Sign-up management: Cognito
+* Sign-up authentication: Flask Login module
 * AWS SDK library for Python: Boto3
 ## Infrastructure
 * Hosting Platform: Free Tier AWS (S3, Lambda)
    * AWS Services that we plan to use
-   * S3: Store files (pictures), Website hosting
-   * Lambda: Host the code
+   * EC2 Server: Host the code and store files
+   * Github for automatic deployment to the EC2
 
 # Solution Design
 The Fixer software will communicate with the user who will input and search for their items, the Facebook Market place to link any items for sale to their respective entry in Fixer, and TinSearch which will be used to search photos via photo recognition. Within fixer we will have our front end web page that allows the use to make requests and provide input to Fixer, the backend python application which will be in charge of performing all the functionality and capabilities of the application, and our database which will be queried by the python application and hold the users account information, item inventory, and photos.
@@ -40,4 +40,3 @@ The Fixer software will communicate with the user who will input and search for 
 
 # Assumptions
 * Using all the AWS services  previously mentioned will be in the free tier.
-* We will be able to integrate our software with the TinSearch photo recognition software. 
