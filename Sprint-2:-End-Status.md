@@ -1,4 +1,3 @@
-# NOT UPDATED - 3/24/2022
 # Project Status Update:   Fixer
 ## Sprint 2 End
 ## Date:  3/24/2022
@@ -22,6 +21,10 @@ See feature progress percentages:
 * US13: warranty / guaranty / Expiration - 0%
 * US14: Curency conversion - 0%
 * US15: User-Guide - 0%
+* US16: AWS Infrastructure Connectivity - 100%
+* US17: Automatic Deployments from GIT to EC2 Server - 100%
+* US18: Automatic Deployment on EC2 server - 50%
+* US19: Add Photo to Item - 0%
 
 See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/projects/1) for story/task progress.
 
