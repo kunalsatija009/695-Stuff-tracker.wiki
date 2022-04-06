@@ -1,7 +1,10 @@
 # Overview
 This page will include our manual test cases to be performed as completion criteria for each of the user stories we will complete during this project. Each user story will have a set of test steps and we will record the current status against each of these test cases here.
 
-# Testing
+# Automated Testing
+> For automated testing we are going to be running our unit tests automatically upon check in to our development branch using Circular CI.
+
+# Manual Test Cases
 ## Test Cases Sprint1
 **US00: Hosting Environment Set-up**
 > No test step here as this is not an application feature. Verify all tasks on the story are complete.
@@ -90,3 +93,33 @@ This page will include our manual test cases to be performed as completion crite
 * Steps Pass: 1, 2
 * Steps Fail: 3 - 6
   * Path to pass: Implementation of the UI to control deleting item
+
+## Test Cases Sprint 3
+**US07: Search items**
+> Verify that the application allows its user to search its items:
+> 1. User enter the web application URL in the application.
+> 2. User enter the username and password in the sign-In form.
+> 3. User successfully logged into the application.
+> 4. User can navigate to page to search an existing item.
+> 5. Enter an items information.
+> 6. Verify that the User can see the desired item.
+
+**US19: Add Photo to Item**
+> Verify that the application allows its user to add an item:
+> 1. User enter the web application URL in the application.
+> 2. User enter the username and password in the sign-In form.
+> 3. User successfully logged into the application.
+> 4. User can navigate to page to add a new item.
+> 5. Verify that the User can enter an item, to a category, with tags and it gets added to the database.
+> 6. Verify that the User can add upload a photo on the add item page.
+
+### Test Results Sprint 3
+**US07: Add Item**
+* Steps Pass: 1, 2
+* Steps Fail: 3 - 6
+  * Path to pass: Complete front end implementaion of UI to search items.
+
+**US05: Update Item**
+* Steps Pass: 1, 2
+* Steps Fail: 3 - 6
+  * Path to pass: Implementation of the backend flask method to add photos to items.
