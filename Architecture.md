@@ -10,10 +10,11 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
 
 ## Tools
 * DynamoDB: Database
-* Sign-up authentication: Flask Login module
+* Sign-up authentication: Cognito
 * AWS SDK library for Python: Boto3
+* Circular CI: CI and Automated Testing
 ## Infrastructure
-* Hosting Platform: Free Tier AWS (S3, Lambda)
+* Hosting Platform: Free Tier AWS
    * AWS Services that we plan to use
    * EC2 Server: Host the code and store files
    * Github for automatic deployment to the EC2
