@@ -50,6 +50,7 @@ The goal for this upcoming week is to make the decision as to whether we continu
     * **Next week:** This coming week Kunal will be working on implementing our log-in/sign-up portion of our application wither in our current set up using Cognito or pivot to Firebase.
 * **Margie**: This week Margie began working in a local branch on the implementation of the search feature in the backend. 
     * **Next week:** Either continuing to develop the backend search, remove, and update capabilities or pivot to get our backend set up with Firebase. 
+Pylint
 * **Tyler**:  This week Tyler performed further research into the feasibility of using Cognito for our user log-in portion of the application.
     * **Next week:** Coming up he will either help get us set up in Firebase or continue setting up the automatic deployment and running of our code on our EC2 server.
 * **Vandan**: This week Vandan worked on beginning the implementation of our remove, update, and search item pages for our front end.
