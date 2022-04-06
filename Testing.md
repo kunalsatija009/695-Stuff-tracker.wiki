@@ -4,7 +4,7 @@ This page will include our manual test cases to be performed as completion crite
 # Automated Testing
 > For automated testing we are going to be running our unit tests automatically upon check in to our development branch using Circular CI.
 
-# Manual Test Cases
+# Manual Testing
 ## Test Cases Sprint1
 **US00: Hosting Environment Set-up**
 > No test step here as this is not an application feature. Verify all tasks on the story are complete.
