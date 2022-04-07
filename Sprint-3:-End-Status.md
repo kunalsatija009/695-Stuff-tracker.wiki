@@ -6,65 +6,65 @@
 **Major Project Feature**
 See feature progress percentages. Note these are subject to change based on our decision between AWS and Firebase:
 * US00: Hosting Environment Setup - 100%
-* US01: Sign-Up Page - 50%
-* US02: Sign-In Page - 50%
+* US01: Sign-Up Page - 75%
+* US02: Sign-In Page - 75%
 * US03: Categorial Capabilities - 100%
 * US04: Adding items - 100%
-* US05: Update Items - 50%
-* US06: Remove Items - 50%
-* US16: AWS Infrastructure Connectivity - 50%
-* US07: Search Items - 30%
+* US05: Update Items - 100%
+* US06: Remove Items - 100%
+* US07: Search Items - 50%
 * US11: Sorting Items - 0%
 * US16: AWS Infrastructure Connectivity - 100%
 * US17: Automatic Deployments from GIT to EC2 Server - 100%
 * US18: Automatic Deployment on EC2 server - 50%
-* US19: Add Photo to Item - 0%
+* US19: Add Photo to Item - 25%
 * US20: Defect Processing - 0%
 
-Future Development: 
-* US08: Sell Items - 0%
-* US09: Donate Items - 0%
-* US10: Suggestions - 0%
-* US12: Share Option - 0%
-* US13: warranty / guaranty / Expiration - 0%
-* US14: Curency conversion - 0%
-* US15: User-Guide - 0%
+Future Enhancement Development: 
+* US08: Sell Items
+* US09: Donate Items
+* US10: Suggestions
+* US12: Share Option
+* US13: warranty / guaranty / Expiration
+* US14: Currency conversion
+* US15: User-Guide
 
 See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/projects/1) for story/task progress.
 
 ## Current Project Status:   _YELLOW_
 
-So far this sprint we have been at a halt on some of our development as we are now faced with a decision to continue down the path we are on with AWS and find some method (potentially Cognito) to perform proper user log-in authentication or move start over using Firebase. 
+This sprint we ultimately decided to move forward with using Cognito for our sign-in/sign-up management. We have some implementation to work through but are very close to completing this. Additionally we have completed user stories to perform the basic CRUD operations on our items and moving forward will be implementing adding photos to items and searching for items.
 
 ## Team Status Summary:
 
-As stated in the previous section we need to make a final decision so we can continue to move forward with either Firebase or AWS. The challenge we are struggling with is that we have put a lot of work already into developing our application/setting up our environment using AWS. However, we are facing difficulties implementing a user log-in/finding something suitable to perform user authentication securely and properly. Firebase has been suggested to the team so our focus this week has been weighing these options and trying to learn more about Firebase. 
+As stated in the previous section this sprint we decided to move forward with Cognito. Upon further investigation we were able to retrieve a one time code from cognito after a user sign's in which we can use through a series of requests to acquire the users username. We are working through completion of this implementation and it is slated to complete within the week. We also added a few more front end/backend pages for viewing a users items, updating the items, and removing the items along with the backend python/flask methods to achieve these operations. Lastly, we have integrated a couple actions into our code to run on each check in. We are using pylint to review our code quality, and CircleCI to run our unit tests automatically. We are still in the works of getting these up and running properly but have the yaml files in place and currently running.
  
 ## Team Goals for the upcoming week: 
 
-The goal for this upcoming week is to make the decision as to whether we continue down the path we are on and trying to work in Cognito (or another user log-in authentication method) or switching out application to use the Firebase platform. Once the decision is made we can continue implementing our current user stories or begin setting things up and developing using Firebase.
+The goal for this upcoming week is to complete implementation of signin/signup now that we have a clear defined path forward. We will be looking at cleaning up our CI environment and getting a certificate in place as our application uses https. Additionally, we plan to begin our sprint 4 implementation of the search feature as well as adding photos to items. 
 
 ## Individual Team Member Status:
 
-* **Kunal**: This week Kunal did research into the possibility of switching our application over to Firebase rather than staying with AWS.
-    * **Next week:** This coming week Kunal will be working on implementing our log-in/sign-up portion of our application wither in our current set up using Cognito or pivot to Firebase.
-* **Margie**: This week Margie began working in a local branch on the implementation of the search feature in the backend. 
-    * **Next week:** Either continuing to develop the backend search, remove, and update capabilities or pivot to get our backend set up with Firebase. 
+* **Kunal**: This week Kunal did research and some initial implementation looking at how to acquire the users username from cognito when a user signs in. Additionally, Kunal set up our connection with CircularCI to automate our unit testing while writing additional unit tests.
+    * **Next week:** This coming week Kunal will be wrapping up implementation of connecting our application with cognito and providing it a username.
+* **Margie**: This week Margie completed the backend database methods for the search capability of items and wrote some unit tests for the database access methods and integrated the new UIs with our backend flask application. Additionally, Margie helped looking into getting a username from the cognito return and set up our pylint action. 
+    * **Next week:** This coming week Margie will fix our pylint action (it is currently faulting after reporting a score), work on the back end for adding a photo, and integrating any new UIs with the backend application.
 Pylint
-* **Tyler**:  This week Tyler performed further research into the feasibility of using Cognito for our user log-in portion of the application.
-    * **Next week:** Coming up he will either help get us set up in Firebase or continue setting up the automatic deployment and running of our code on our EC2 server.
-* **Vandan**: This week Vandan worked on beginning the implementation of our remove, update, and search item pages for our front end.
-    * **Next week:** Continue development on the front end pages, depending on our decision of AWS vs Firebase.
+* **Tyler**:  This week Tyler helped to research and develop a script to take the code returned from Cognito to request access to the username of the logged-in user. Additionally, Tyler worked to get our URLs set up.
+    * **Next week:** Coming up Tyler will be working to get a certificate in place for proper access to our application. Also Tyler will be looking into additional CI actions to help automate our testing and deployment further.
+* **Vandan**: This week Vandan worked on implementation of our remove, update, and display items pages.
+    * **Next week:** Coming up Vandan will be working on our search item page and then helping to integrate with the backend.
 
 ## Past week team activities:
 
-* Sprint kickoff meeting 3/24/2022, Kunal, Margie, Tyler, Vandan
-* Working group meeting 3/27/2022, Kunal, Margie, Vandan
+* Sprint kickoff meeting 3/31/2022, Kunal, Margie, Tyler, Vandan
+* Working group meeting 4/4/2022, Kunal, Margie, Tyler, Vandan
+* Working group meeting 4/6/2022, Kunal, Margie, Tyler, Vandan
 * WhatsApp daily communication, Kunal, Margie, Tyler, Vandan
 
 ## Team Project Decisions:
 
-No official decision yet but we need to decide this week whether to try and proceed with AWS or switch to Firebase.
+Of note this week we made large strides to better understand cognito and have decided to push forward with using this for our user sign-in/sign-up authentication and management.
 
 ## Other Comments:
 
