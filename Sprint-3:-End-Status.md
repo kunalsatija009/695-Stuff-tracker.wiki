@@ -64,7 +64,7 @@ Pylint
 
 ## Team Project Decisions:
 
-Of note this week we made large strides to better understand cognito and have decided to push forward with using this for our user sign-in/sign-up authentication and management.
+Of note this week we made large strides to better understand Cognito and have decided to push forward with using this for our user sign-in/sign-up authentication and management. Also, as we come down to the end of the project we organized our project backlog to move some features to our list of potential future enhancements to focus on delivering a the most value to our project in the time we have left while leaving time for bug defect processing.
 
 ## Other Comments:
 
