@@ -1,5 +1,5 @@
 # Project Status Update:   Fixer
-## End of Sprint 4
+## Middle of Sprint 4
 ## Date:  4/14/2022
 ## Major Project Feature Summary:
 
@@ -13,17 +13,20 @@ See feature progress percentages. Note these are subject to change based on our 
 * US05: Update Items - 100%
 * US06: Remove Items - 100%
 * US07: Search Items - 75%
-* US11: Sorting Items - 0%
 * US16: AWS Infrastructure Connectivity - 100%
 * US17: Automatic Deployments from GIT to EC2 Server - 100%
 * US18: Automatic Deployment on EC2 server - 75%
 * US19: Add Photo to Item - 25%
 * US20: Defect Processing - 0%
+   * Known Defect:
+      * Sign-out capability
+      * Color scheme on webpage
 
 Future Enhancement Development: 
 * US08: Sell Items
 * US09: Donate Items
 * US10: Suggestions
+* US11: Sorting Items
 * US12: Share Option
 * US13: warranty / guaranty / Expiration
 * US14: Currency conversion
@@ -31,40 +34,40 @@ Future Enhancement Development:
 
 See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/projects/1) for story/task progress.
 
-## Current Project Status:   _YELLOW_
+## Current Project Status:   _GREEN_
 
-This sprint we ultimately decided to move forward with using Cognito for our sign-in/sign-up management. We have some implementation to work through but are very close to completing this. Additionally we have completed user stories to perform the basic CRUD operations on our items and moving forward will be implementing adding photos to items and searching for items.
+Out current sprint status is green. We are on track to complete our final features and have made good strides on some of our GitHub actions and automatic deployment.
 
 ## Team Status Summary:
 
-As stated in the previous section this sprint we decided to move forward with Cognito. Upon further investigation we were able to retrieve a one time code from cognito after a user sign's in which we can use through a series of requests to acquire the users username. We are working through completion of this implementation and it is slated to complete within the week. We also added a few more front end/backend pages for viewing a users items, updating the items, and removing the items along with the backend python/flask methods to achieve these operations. Lastly, we have integrated a couple actions into our code to run on each check in. We are using pylint to review our code quality, and CircleCI to run our unit tests automatically. We are still in the works of getting these up and running properly but have the yaml files in place and currently running.
+Currently our team is in good standing to finishing the remaining features which are the search and add photo features. As well as improve upon our current CI/CD pipeline. Right now we are running pylint and circularCI (running our UTs) upon code check in. There is an error code reported at the end of running the pylint script that needs to be looked into but we do get a score reported currently. Additionally, we currently are getting a certificate error when getting to the main portion of our app that can be bypassed in some browsers but ultimately we need to get the certificate working so that anyone can run the app from any browser. 
  
 ## Team Goals for the upcoming week: 
 
-The goal for this upcoming week is to complete implementation of signin/signup now that we have a clear defined path forward. We will be looking at cleaning up our CI environment and getting a certificate in place as our application uses https. Additionally, we plan to begin our sprint 4 implementation of the search feature as well as adding photos to items. 
+The goal for this upcoming week is to complete implementation of the search function, complete implementation of adding a photo to S3 and storing a link in DynamoDB for a specific item as well as begin or complete display of the photo. We will also aim to fix our background color issue. Lastly, we will continue to improve our use of GitHub actions in our CI/CD pipeline and properly authenticate our application using a certificate.
 
 ## Individual Team Member Status:
 
-* **Kunal**: This week Kunal did research and some initial implementation looking at how to acquire the users username from cognito when a user signs in. Additionally, Kunal set up our connection with CircularCI to automate our unit testing while writing additional unit tests.
-    * **Next week:** This coming week Kunal will be wrapping up implementation of connecting our application with cognito and providing it a username.
-* **Margie**: This week Margie completed the backend database methods for the search capability of items and wrote some unit tests for the database access methods and integrated the new UIs with our backend flask application. Additionally, Margie helped looking into getting a username from the cognito return and set up our pylint action. 
-    * **Next week:** This coming week Margie will fix our pylint action (it is currently faulting after reporting a score), work on the back end for adding a photo, and integrating any new UIs with the backend application.
-Pylint
-* **Tyler**:  This week Tyler helped to research and develop a script to take the code returned from Cognito to request access to the username of the logged-in user. Additionally, Tyler worked to get our URLs set up.
-    * **Next week:** Coming up Tyler will be working to get a certificate in place for proper access to our application. Also Tyler will be looking into additional CI actions to help automate our testing and deployment further.
-* **Vandan**: This week Vandan worked on implementation of our remove, update, and display items pages.
-    * **Next week:** Coming up Vandan will be working on our search item page and then helping to integrate with the backend.
+* **Kunal**: This week Kunal did research and began looking into adding photos for items to our S3 bucket so that we can use those photos to display along side other item info for each item.
+    * **Next week:** This coming week Kunal will be continuing to implement and integrate our photo adding/displaying capability to our application.
+* **Margie**: This week Margie completed worked on integrating the search capability, which is still currently in progress. She also set up our circularCI config to run our current set of unit tests. Additionally Margie has been continually working to maintain the Wiki and Project in GitHub.
+    * **Next week:** This coming week Margie will continue to look into fixing the pylint yml file so that it does not report an error, adding additional unit tests, and also looking at integrating a code coverage report. Additionally she will be completing the development and integration of our search capability from front end to back end. 
+* **Tyler**:  This week Tyler set up our S3 service for storing item photographs that users upload. Additionally Tyler continues to work on getting our application to automatically run upon deployment to our server and working on getting a working certificate for our application as we are using https.
+    * **Next week:** Coming up Tyler will be continuing to work on getting a certificate in place for proper access to our application.
+* **Vandan**: This week Vandan worked on implementation of our search item page.
+    * **Next week:** Coming up Vandan will be focused on fixing the issues seen with our CSS/JS relating to the color issue of the background of our application.
 
 ## Past week team activities:
 
-* Sprint kickoff meeting 3/31/2022, Kunal, Margie, Tyler, Vandan
-* Working group meeting 4/4/2022, Kunal, Margie, Tyler, Vandan
-* Working group meeting 4/6/2022, Kunal, Margie, Tyler, Vandan
+* Sprint kickoff meeting 4/7/2022, Kunal, Margie, Tyler, Vandan
+* Working group meeting 4/11/2022, Kunal, Margie, Tyler, Vandan
+* Working meeting 4/12/2022, Margie, Vandan
+* Working meeting 4/13/2022, Margie, Tyler
 * WhatsApp daily communication, Kunal, Margie, Tyler, Vandan
 
 ## Team Project Decisions:
 
-Of note this week we made large strides to better understand Cognito and have decided to push forward with using this for our user sign-in/sign-up authentication and management. Also, as we come down to the end of the project we organized our project backlog to move some features to our list of potential future enhancements to focus on delivering a the most value to our project in the time we have left while leaving time for bug defect processing.
+No major project decisions this week.
 
 ## Other Comments:
 
