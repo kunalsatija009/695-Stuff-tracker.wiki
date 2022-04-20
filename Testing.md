@@ -6,7 +6,7 @@ This page will include our manual test cases to be performed as completion crite
 > Pylint will run on each code check-in to measure the quality of the source code being produced.
 
 # Manual Testing
-## Test Cases Sprint1
+## Test Cases
 **US00: Hosting Environment Set-up**
 > No test step here as this is not an application feature. Verify all tasks on the story are complete.
 
@@ -31,27 +31,6 @@ This page will include our manual test cases to be performed as completion crite
 > 3. User successfully logged into the application.
 > 4. User can navigate to page to add a new category.
 > 5. Verify that the User can enter a Category with a description and add it to their categories.
-
-### Test Results Sprint 1
-**US00: Hosting Environment Set-up**
-> N/A
-
-**US01: Sign-Up Page**
-* Steps Pass: 1 - 3
-* Steps Fail: 4 
-  * Path to pass: Complete implementation of authentication via Flask built in auth
-
-**US02: Sign-In Page**
-* Steps Pass: 1 - 3
-* Steps Fail: 4
-  * Path to pass: Complete implementation of authentication via Flask built in auth
-
-**US03: Categorial capability** 
-* Steps Pass: 1, 2, 4, 5
-* Steps Fail: 3
-  * Path to pass: Complete implementation of authentication via Flask built in auth
-
-## Test Cases Sprint 2
 
 **US04: Add Item**
 > Verify that the application allows its user to add an item:
@@ -79,32 +58,13 @@ This page will include our manual test cases to be performed as completion crite
 > 5. Verify that the User can get an item from its name.
 > 6. Verify that the User can delete the item and it reflects in the database.
 
-### Test Results Sprint 2
-**US04: Add Item**
-* Steps Pass: 1, 2, 4, 5
-* Steps Fail: 3
-  * Path to pass: Complete implementation of authentication via Flask built in auth
-![Add Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/add_item.png)
-
-**US05: Update Item**
-* Steps Pass: 1, 2
-* Steps Fail: 3 - 6
-  * Path to pass: Implementation of the UI to control updating item
-
-**US06: Remove Item** 
-* Steps Pass: 1, 2
-* Steps Fail: 3 - 6
-  * Path to pass: Implementation of the UI to control deleting item
-
-## Test Cases Sprint 3
 **US07: Search items**
 > Verify that the application allows its user to search its items:
 > 1. User enter the web application URL in the application.
 > 2. User enter the username and password in the sign-In form.
 > 3. User successfully logged into the application.
-> 4. User can navigate to page to search an existing item.
-> 5. Enter an items information.
-> 6. Verify that the User can see the desired item.
+> 4. Enter a search word in the search bar on the home page.
+> 5. Verify that the User can see the matching item(s).
 
 **US19: Add Photo to Item**
 > Verify that the application allows its user to add an item:
@@ -115,13 +75,54 @@ This page will include our manual test cases to be performed as completion crite
 > 5. Verify that the User can enter an item, to a category, with tags and it gets added to the database.
 > 6. Verify that the User can add upload a photo on the add item page.
 
-### Test Results Sprint 3
-**US07: Add Item**
-* Steps Pass: 1, 2
-* Steps Fail: 3 - 6
-  * Path to pass: Complete front end implementaion of UI to search items.
+### Test Results
+**US00: Hosting Environment Set-up**
+> N/A
+
+**US01: Sign-Up Page**
+* Steps Pass: All
+* Steps Fail: N/A
+* Web Page:
+![Sign Up](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/sign_up.png)
+
+**US02: Sign-In Page**
+* Steps Pass: All
+* Steps Fail: N/A
+* Web Page:
+![Sign In](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/sign_in.png)
+
+**US03: Categorial capability** 
+* Steps Pass: All
+* Steps Fail: N/A
+* Web Page:
+![Add Category](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/add_category.png)
+
+**US04: Add Item**
+* Steps Pass: All
+* Steps Fail: N/A
+* Web Page:
+![Add Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/add_item.png)
 
 **US05: Update Item**
+* Steps Pass: All
+* Steps Fail: N/A
+* Web Page:
+![Update Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/update_item.png)
+
+**US06: Remove Item** 
+* Steps Pass: All
+* Steps Fail: N/A
+* Web Page:
+![Remove Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/remove_item.png)
+
+**US07: Search items**
+* Steps Pass: All
+* Steps Fail: N/A
+  * Path to pass: Complete front end implementaion of UI to search items.
+* Web Page(s):
+![Search Items](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/home_page.png)
+
+**US19: Add Photo to Item**
 * Steps Pass: 1, 2
 * Steps Fail: 3 - 6
   * Path to pass: Implementation of the backend flask method to add photos to items.
