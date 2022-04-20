@@ -75,9 +75,9 @@ This page will include our manual test cases to be performed as completion crite
 > 5. Verify that the User can enter an item, to a category, with tags and it gets added to the database.
 > 6. Verify that the User can add upload a photo on the add item page.
 
-### Test Results
+## Test Results
 **US00: Hosting Environment Set-up**
-> N/A
+* N/A
 
 **US01: Sign-Up Page**
 * Steps Pass: All
