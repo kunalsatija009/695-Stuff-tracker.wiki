@@ -13,6 +13,8 @@ Fixer will be a web application hosted on AWS S3 with the python backend applica
 * Sign-up authentication: Cognito
 * AWS SDK library for Python: Boto3
 * Circular CI: CI and Automated Testing
+* Pylint: Static Code Analysis
+
 ## Infrastructure
 * Hosting Platform: Free Tier AWS
    * AWS Services that we plan to use
