@@ -84,6 +84,7 @@ This page will include our manual test cases to be performed as completion crite
 * Steps Pass: 1, 2, 4, 5
 * Steps Fail: 3
   * Path to pass: Complete implementation of authentication via Flask built in auth
+![Add Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/add_item.png)
 
 **US05: Update Item**
 * Steps Pass: 1, 2
