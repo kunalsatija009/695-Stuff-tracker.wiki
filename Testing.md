@@ -4,6 +4,7 @@ This page will include our manual test cases to be performed as completion crite
 # Automated Testing
 > For automated testing we are going to be running our unit tests automatically upon check in to our development branch using Circular CI.
 > Pylint will run on each code check-in to measure the quality of the source code being produced.
+> * [CircleCI](https://app.circleci.com/pipelines/github/kunalsatija009/695-Stuff-tracker)
 
 # Manual Testing
 ## Test Cases
