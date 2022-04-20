@@ -36,15 +36,15 @@ See [Fixer Project Board](https://github.com/kunalsatija009/695-Stuff-tracker/pr
 
 ## Current Project Status:   _GREEN_
 
-Out current sprint status is green. We are on track to complete our final features and have made good strides on some of our GitHub actions and automatic deployment.
+Out current sprint status is green. We are on track to complete our final photo capability feature and wrap up development of our project and final demonstration.
 
 ## Team Status Summary:
 
-Currently our team is in good standing to finishing the remaining features which are the search and add photo features. As well as improve upon our current CI/CD pipeline. Right now we are running pylint and circularCI (running our UTs) upon code check in. There is an error code reported at the end of running the pylint script that needs to be looked into but we do get a score reported currently. Additionally, we currently are getting a certificate error when getting to the main portion of our app that can be bypassed in some browsers but ultimately we need to get the certificate working so that anyone can run the app from any browser. 
+Currently our team is still in good standing to finishing the remaining feature to add photos for individual items. We completed this sprint our second to last feature which was being able to search on a key word. There is still an error code reported at the end of running the pylint script that needs to be looked into but we do get a score reported currently. We got the certificate error when getting to the main portion of our app fixed so now a user can securely enter into our application. Lastly, we will be cleaning up our front end, back end, and preparing for our final demonstration.
  
 ## Team Goals for the upcoming week: 
 
-The goal for this upcoming week is to wrap up our development, particular
+The goal for this upcoming week is to wrap up our development of the add photo function and being pulling together our final demonstration material so that the following week will be clean up and demo prep.
 
 ## Individual Team Member Status:
 
