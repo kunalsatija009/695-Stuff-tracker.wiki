@@ -17,9 +17,10 @@ See feature progress percentages. Note these are subject to change based on our 
 * US17: Automatic Deployments from GIT to EC2 Server - 100%
 * US18: Automatic Deployment on EC2 server - 75%
 * US19: Add Photo to Item - 50%
-* US20: Defect Processing - 50%
-   * Known Defect:
+* US20: Defect Processing - 33%
+   * Known Defects:
       * Sign-out capability 
+      * Need to add more categories or make it an open field
       * Color scheme on webpage - COMPLETE
 
 Future Enhancement Development: 
