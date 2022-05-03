@@ -91,6 +91,8 @@ This page will include our manual test cases to be performed as completion crite
 * Steps Fail: N/A
 * Web Page:
 ![Sign In](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/sign_in.png)
+![Home Page](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/home_page.png)
+![Home Page Display](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/homepage_2.png)
 
 **US03: Categorial capability** 
 * Steps Pass: All
@@ -119,11 +121,11 @@ This page will include our manual test cases to be performed as completion crite
 **US07: Search items**
 * Steps Pass: All
 * Steps Fail: N/A
-  * Path to pass: Complete front end implementaion of UI to search items.
 * Web Page(s):
-![Search Items](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/home_page.png)
+![Search Items](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/search.png)
+![Home Page Display](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/search_tags.png)
 
 **US19: Add Photo to Item**
-* Steps Pass: 1, 2
-* Steps Fail: 3 - 6
+* Steps Pass: All
+* Steps Fail: N/A
   * Path to pass: Implementation of the backend flask method to add photos to items.
