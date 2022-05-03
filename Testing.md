@@ -84,12 +84,14 @@ This page will include our manual test cases to be performed as completion crite
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page:
+
 ![Sign Up](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/sign_up.png)
 
 **US02: Sign-In Page**
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page:
+
 ![Sign In](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/sign_in.png)
 ![Home Page](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/home_page.png)
 ![Home Page Display](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/homepage_2.png)
@@ -98,34 +100,43 @@ This page will include our manual test cases to be performed as completion crite
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page:
+
 ![Add Category](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/add_category.png)
 
 **US04: Add Item**
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page:
+
 ![Add Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/add_item.png)
 
 **US05: Update Item**
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page:
+
 ![Update Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/update_item.png)
 
 **US06: Remove Item** 
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page:
+
 ![Remove Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/remove_item.png)
 
 **US07: Search items**
 * Steps Pass: All
 * Steps Fail: N/A
 * Web Page(s):
-![Search Items](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/search.png)
-![Home Page Display](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/search_tags.png)
+
+![Search Bar](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/search.png)
+![Search Display](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/search_tag.png)
 
 **US19: Add Photo to Item**
 * Steps Pass: All
 * Steps Fail: N/A
-  * Path to pass: Implementation of the backend flask method to add photos to items.
+* Web Page(s):
+
+![All Items](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/all_items.png)
+![Single Item](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/single_item.png)
+![Related Items](https://github.com/kunalsatija009/695-Stuff-tracker/blob/main/images/related_items.png)
